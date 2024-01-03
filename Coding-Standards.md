@@ -25,9 +25,36 @@ Code must be easy to read, so don't try clubbing multiple conditions in one line
 If you have multiple functions in a file, the calling function should be on the top and the called functions should be below. Check the example below:
 
 
+```
+def fa():
+  fb()
+  fc()
 
+def fb():
+  pass
 
+def fc():
+  pass
+```
+## All business logic must be API friendly and must be implemented in Server Side (Python)
 
+If you are implementing business logic like calculations or setting a value based on another, then it must be implemented in the Python controller along with the JS controller. The reason is that when documents are posted via REST API, then only the server side code is executed.
 
+## Commit Messages
 
+Commit messages must follow the conventional commit specifications ([https://www.conventionalcommits.org/en/v1.0.0-beta.2/](https://www.conventionalcommits.org/en/v1.0.0-beta.2/))
 
+## Code Comments
+While we believe that code should be written in a self-explanatory way, comments will go a long way in expressing "why" the code is written in a particular manner.
+
+We don't expect heavily commented code, but some explanation of what a method does is required. [Read this post](http://antirez.com/news/124) on why code commenting is important.
+
+## Avoid using Deprecated API
+The API used in the pull request must be the latest recommended methods and usage of globals like cur_frm must be avoided.
+
+Examples:
+
+* `$c_obj()`
+* `cur_frm`
+* `get_query`
+* `add_fetch`
