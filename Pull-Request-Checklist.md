@@ -1,0 +1,1 @@
+Before you send a pull request, make sure to read the [Contribution Guide](https://github.com/SanU-Development-Team/Academia/wiki/Contribution-Guidelines)
